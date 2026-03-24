@@ -1,0 +1,21 @@
+# Ignore Python Virtual Environment
+.venv/
+venv/
+
+# Ignore compiled Python files
+*.pyc
+__pycache__/
+*.pyo
+
+# Ignore database file
+db.sqlite3
+
+# Ignore system files (MacOS & VSCode)
+.DS_Store
+.vscode/
+
+# Ignore static and media files if using Django
+staticfiles/
+media/
+__pycache__/
+*.pyc
